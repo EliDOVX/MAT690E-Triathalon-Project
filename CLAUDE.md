@@ -2,7 +2,7 @@
 
 This repository is a team's MAT690 math modeling paper on **HiMCM 2016 Problem A, "Swim, Bike, and
 Run"** (planning a triathlon's divisions and wave starts to limit congestion and road closure). The
-repository's name ("Online Shipping") is a mistake; ignore it. The problem is in `docs/PROBLEM.md`.
+problem is in `docs/PROBLEM.md`.
 
 Read this file, `docs/PROBLEM.md`, `docs/TASKS.md`, the end of `docs/LOG.md` and `docs/DECISIONS.md`
 before doing anything. Where this file and a team member's instruction disagree, the team member wins.

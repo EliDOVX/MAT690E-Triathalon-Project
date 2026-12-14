@@ -2,8 +2,7 @@
 
 A MAT690 math modeling project on HiMCM 2016 Problem A, "Swim, Bike, and Run": a town plans an
 Olympic-distance triathlon for about 2,000 athletes and needs divisions and a schedule of wave starts
-that keep the course uncongested and the roads closed for no more than 5.5 hours. (The repository's
-name, "Online Shipping", is a leftover mistake.)
+that keep the course uncongested and the roads closed for no more than 5.5 hours.
 
 **Start with the paper:** *(link to be added when the paper exists)*.
 

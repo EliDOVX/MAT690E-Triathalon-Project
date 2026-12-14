@@ -9,8 +9,8 @@ Gates (Setup, Plan, First version, Model freeze, Text freeze) are signed off her
 ---
 
 **D1. 2026-12-14. Problem: HiMCM 2016 Problem A.** Decided by: *(team member's name)*.
-"Repository is misnamed." The project is HiMCM 2016 Problem A, "Swim, Bike, and Run", not the
-"Online Shipping" the repository's name suggests.
+"Repository is misnamed." The project is HiMCM 2016 Problem A, "Swim, Bike, and Run". The
+repository was renamed from MAT690-Online-Shipping-Project to MAT690E-Triathalon-Project.
 
 **D2. 2026-12-14. Page limit.** Decided by: *(team member's name)*, from the course rules.
 "Page limit is 8-20 pages not including references, title, table of contents, appendices, executive
