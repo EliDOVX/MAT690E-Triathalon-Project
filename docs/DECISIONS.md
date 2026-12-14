@@ -32,6 +32,6 @@ addition, name it once here, and add its rows to `docs/plan/requirements.md`.
 
 ## Still to decide
 
-- Due date, submission format (Google Doc again?), AI Use Statement requirements, any teacher
-  extension, font, size and margins.
+- Due date, submission format (Google Doc again?), AI Use Statement requirements, font, size and
+  margins.
 - Public repository or teacher invited.
