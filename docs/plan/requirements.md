@@ -11,9 +11,8 @@ wrong last time).
 | R3 | Problem Part 1(a): the divisions to use | An actual list of divisions | *(plan)* | *(paper)* | Answer in the form asked |
 | R4 | Problem Part 1(b): a schedule of wave start times | An actual schedule: a table of waves (who is in each) and start times | *(plan)* | *(paper)* | Answer in the form asked |
 | R5 | Problem Part 2: congestion and road-closure advantages of changing the swim, bike or run distances | A comparison of distance options against the Problem Part 1 result, using the same measures (R1, R2) | *(plan)* | *(paper)* | If an option changes nothing, say so and why |
-| R6 | Problem Part 3: two-page letter to the Mayor; second page is the race-day schedule | The letter, written last, using the numbers from R1–R5 | *(plan)* | *(paper)* | The letter's numbers must match the body |
+| R6 | ~~Problem Part 3: two-page letter to the Mayor~~ | Not required by the course (D4). The race-day schedule is covered by R4 | — | — | — |
 | R7 | Course: 8 to 20 pages, excluding references, title, contents, appendices, executive summary, AI Use Statement | Page count measured in Google Docs, with margin | — | — | Measure in Google Docs early, not in a local PDF |
 | R8 | Course: the paper links to this repository | Repository public or shared with the teacher; README points to the paper | — | — | A private repository gives the reader a 404 |
 
-Open: whether the letter (R6) is required by the course and whether it counts toward the page limit
-(see `docs/DECISIONS.md`).
+Open: the teacher extension is not released yet (D5). When it is, add its rows here.

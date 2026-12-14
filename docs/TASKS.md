@@ -15,7 +15,8 @@ the log entry. Task numbers are never reused.
 | T5 | Options for a measurable definition of congestion for swim, bike and run, each tied to an outside source (course capacity, drafting/passing rules, density standards). Subject searches only (Rule 1) | agent | `docs/plan/congestion-options.md` | Options with sources and consequences, for the team to choose |
 | T6 | Options for how to measure road-closure time (which segments, from when to when, rolling vs. whole-course closure, cutoffs for slow athletes) | agent | `docs/plan/road-closure-options.md` | Options with consequences, for the team to choose |
 | T7 | Draft the plan from `docs/plan/requirements.md` once T5 and T6 are decided | agent + team | `docs/plan/` | Plan gate signed off |
-| T8 | Bring `paper/build_paper.py` from the previous project and adapt it; make the paper outline | agent | `paper/` | One command builds `.md`, `.docx`, `.pdf` |
+| T8 | Adapt the previous project's `paper/build_paper.py` (ask the team for the file: sessions here cannot reach that repository); make the paper outline | agent | `paper/` | One command builds `.md`, `.docx`, `.pdf` |
+| T9 | Add the teacher extension when it is released: text to `docs/PROBLEM.md`, rows to `docs/plan/requirements.md` | human + agent | `docs/` | Extension recorded and in the requirements table |
 
 ## Claimed
 

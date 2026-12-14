@@ -20,11 +20,18 @@ summary, or AI use statement." The contest's 33-page limit does not apply.
 "Paper will link to the repository." Before submission the repository must be made public or the
 teacher invited (task T2), and everything committed must be fit for the teacher to read.
 
+**D4. 2026-12-14. No letter to the Mayor.** Decided by: *(team member's name)*, from the course rules.
+"Letter isn't required." The problem's Part III (two-page letter to the Mayor) is not part of this
+paper. The race-day schedule is still answered in the body as Problem Part 1(b).
+
+**D5. 2026-12-14. Teacher extension not released yet.** Decided by: *(team member's name)*.
+"Teacher extension is not in yet." When it arrives, add it to `docs/PROBLEM.md` labeled as a teacher
+addition, name it once here, and add its rows to `docs/plan/requirements.md`.
+
 ---
 
 ## Still to decide
 
-- Whether the two-page letter to the Mayor is required, and whether it counts toward the 20 pages.
 - Due date, submission format (Google Doc again?), AI Use Statement requirements, any teacher
   extension, font, size and margins.
 - Public repository or teacher invited.

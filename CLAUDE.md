@@ -18,6 +18,10 @@ open it, and record what happened in `docs/LOG.md`.
 
 ## How work is shared
 
+- **The previous project's repository is not reachable from here.** When a task needs one of its
+  files (e.g. `paper/build_paper.py`, its `CLAUDE.md`), ask the team for it at that point; don't
+  rebuild it from scratch.
+
 - **Shared record on `main`:** `docs/TASKS.md` (claim before starting), `docs/LOG.md` (append only),
   `docs/ASSUMPTIONS.md`, `docs/DECISIONS.md`. A new session should understand the state of the project
   from these alone.
@@ -47,7 +51,8 @@ open it, and record what happened in `docs/LOG.md`.
    plan's Part 1 is approved**; code before then only explores the data (`models/explore/`).
 3. **First end-to-end version:** crude, but answers every problem part with one figure each.
 4. **Improve and analyze:** sensitivity checks, then **model freeze** two days before the due date.
-5. **Paper:** outline early; sections written as their model part freezes; letter and summary last.
+5. **Paper:** outline early; sections written as their model part freezes; executive summary last.
+   There is no letter to the Mayor (D4).
 6. **Review and format:** consistency check (`docs/plan/final-checklist.md`), page count in Google
    Docs, text freeze.
 
@@ -86,7 +91,7 @@ open it, and record what happened in `docs/LOG.md`.
 
 - The reader knows basic math: define every term before using it.
 - Answer each question first, in its own terms (a list of divisions, a table of wave start times),
-  then explain. The summary and the letter state the answers with numbers.
+  then explain. The executive summary states the answers with numbers.
 - Equations in LaTeX with every variable defined, with units; each section that uses variables ends
   with a variable table.
 - Tables and figures numbered by section (Table 4.1, Figure 4.2); every figure has a caption saying

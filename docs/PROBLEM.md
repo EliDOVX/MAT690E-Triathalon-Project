@@ -65,6 +65,8 @@ rule is kept in `docs/DECISIONS.md`.
 
 - **Page limit (confirmed 2026-12-14):** 8 to 20 pages, not counting references, title page, table of
   contents, appendices, executive summary, or AI Use Statement.
-- **Still to confirm with the teacher:** whether the two-page letter to the Mayor is required and
-  whether it counts toward the 20 pages; due date; submission format; AI Use Statement requirements;
-  any added question (a "teacher extension"); font, size and margins.
+- **Letter to the Mayor (confirmed 2026-12-14):** not required, so Part III is not answered.
+- **Teacher extension:** expected, not released yet (as of 2026-12-14). It will be added here when it
+  arrives.
+- **Still to confirm with the teacher:** due date; submission format; AI Use Statement requirements;
+  font, size and margins.
