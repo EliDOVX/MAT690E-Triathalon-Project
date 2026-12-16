@@ -1,0 +1,21 @@
+dataset,leg_a,leg_b,spearman,pearson_of_logs
+"problem data, all",SWIM,T1,0.331,0.372
+"problem data, all",SWIM,BIKE,0.397,0.441
+"problem data, all",SWIM,T2,0.417,0.438
+"problem data, all",SWIM,RUN,0.454,0.485
+"problem data, all",T1,BIKE,0.789,0.777
+"problem data, all",T1,T2,0.746,0.76
+"problem data, all",T1,RUN,0.6,0.61
+"problem data, all",BIKE,T2,0.642,0.639
+"problem data, all",BIKE,RUN,0.677,0.687
+"problem data, all",T2,RUN,0.628,0.634
+"problem data, open categories",SWIM,T1,0.288,0.318
+"problem data, open categories",SWIM,BIKE,0.359,0.395
+"problem data, open categories",SWIM,T2,0.378,0.38
+"problem data, open categories",SWIM,RUN,0.415,0.428
+"problem data, open categories",T1,BIKE,0.777,0.764
+"problem data, open categories",T1,T2,0.731,0.743
+"problem data, open categories",T1,RUN,0.574,0.579
+"problem data, open categories",BIKE,T2,0.62,0.614
+"problem data, open categories",BIKE,RUN,0.657,0.663
+"problem data, open categories",T2,RUN,0.603,0.599

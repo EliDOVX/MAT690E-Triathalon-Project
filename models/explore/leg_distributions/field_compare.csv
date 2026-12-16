@@ -1,0 +1,13 @@
+dataset,leg,n,median_min,cv,skew,p95_over_p50
+"problem data, all",SWIM,3217,22.4,0.181,1.1,1.351
+"problem data, all",T1,3217,7.62,0.406,1.38,1.937
+"problem data, all",BIKE,3217,85.93,0.163,1.33,1.338
+"problem data, all",T2,3217,2.73,0.546,1.91,2.384
+"problem data, all",RUN,3217,58.28,0.204,1.05,1.435
+"problem data, all",FINALTM,3217,178.75,0.166,0.88,1.339
+"problem data, open categories",SWIM,3137,22.52,0.175,1.24,1.347
+"problem data, open categories",T1,3137,7.72,0.399,1.39,1.916
+"problem data, open categories",BIKE,3137,86.3,0.16,1.39,1.334
+"problem data, open categories",T2,3137,2.77,0.536,1.94,2.363
+"problem data, open categories",RUN,3137,58.62,0.198,1.16,1.43
+"problem data, open categories",FINALTM,3137,179.75,0.16,1.0,1.333

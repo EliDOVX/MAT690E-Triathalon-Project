@@ -1,0 +1,73 @@
+dataset,leg,n,source,p5,p50,p95,p99
+"problem data, all",SWIM,3217,data,17.3,22.4,30.26,35.43
+"problem data, all",SWIM,3217,normal,16.13,22.97,29.8,32.63
+"problem data, all",SWIM,3217,lognormal,17.0,22.62,30.09,33.86
+"problem data, all",SWIM,3217,gamma,16.79,22.73,29.94,33.32
+"problem data, all",SWIM,3217,weibull,13.8,23.0,30.65,33.35
+"problem data, all",SWIM,3217,shifted lognormal,17.16,22.5,30.34,34.58
+"problem data, all",T1,3217,data,4.15,7.62,14.75,19.43
+"problem data, all",T1,3217,normal,2.74,8.26,13.79,16.08
+"problem data, all",T1,3217,lognormal,4.11,7.68,14.34,18.57
+"problem data, all",T1,3217,gamma,3.86,7.87,14.01,17.25
+"problem data, all",T1,3217,weibull,2.91,8.07,14.31,16.94
+"problem data, all",T1,3217,shifted lognormal,4.22,7.56,14.72,19.72
+"problem data, all",BIKE,3217,data,70.15,85.93,114.94,130.73
+"problem data, all",BIKE,3217,normal,64.77,88.53,112.29,122.13
+"problem data, all",BIKE,3217,lognormal,67.93,87.46,112.6,125.02
+"problem data, all",BIKE,3217,gamma,67.11,87.81,112.4,123.77
+"problem data, all",BIKE,3217,weibull,54.82,88.59,116.03,125.6
+"problem data, all",BIKE,3217,shifted lognormal,69.86,86.19,115.08,132.82
+"problem data, all",T2,3217,data,1.32,2.73,6.52,9.36
+"problem data, all",T2,3217,normal,0.32,3.18,6.04,7.22
+"problem data, all",T2,3217,lognormal,1.26,2.81,6.28,8.77
+"problem data, all",T2,3217,gamma,1.12,2.93,6.09,7.85
+"problem data, all",T2,3217,weibull,0.79,2.99,6.31,7.85
+"problem data, all",T2,3217,shifted lognormal,1.3,2.75,6.5,9.46
+"problem data, all",RUN,3217,data,44.03,58.28,83.62,97.97
+"problem data, all",RUN,3217,normal,39.91,60.1,80.29,88.65
+"problem data, all",RUN,3217,lognormal,42.77,58.94,81.22,92.76
+"problem data, all",RUN,3217,gamma,42.07,59.33,80.76,90.95
+"problem data, all",RUN,3217,weibull,34.64,60.28,82.31,90.2
+"problem data, all",RUN,3217,shifted lognormal,43.48,58.41,82.39,96.18
+"problem data, all",FINALTM,3217,data,141.19,178.75,239.35,269.24
+"problem data, all",FINALTM,3217,normal,133.21,183.04,232.86,253.51
+"problem data, all",FINALTM,3217,lognormal,138.84,180.67,235.09,262.19
+"problem data, all",FINALTM,3217,gamma,137.38,181.46,234.09,258.53
+"problem data, all",FINALTM,3217,weibull,116.9,184.0,237.45,255.92
+"problem data, all",FINALTM,3217,shifted lognormal,140.52,179.47,237.62,269.42
+"problem data, open categories",SWIM,3137,data,17.68,22.52,30.33,35.52
+"problem data, open categories",SWIM,3137,normal,16.48,23.14,29.8,32.56
+"problem data, open categories",SWIM,3137,lognormal,17.38,22.81,29.96,33.54
+"problem data, open categories",SWIM,3137,gamma,17.15,22.92,29.87,33.11
+"problem data, open categories",SWIM,3137,weibull,14.01,23.17,30.73,33.39
+"problem data, open categories",SWIM,3137,shifted lognormal,17.79,22.53,30.55,35.34
+"problem data, open categories",T1,3137,data,4.31,7.72,14.78,19.46
+"problem data, open categories",T1,3137,normal,2.87,8.36,13.86,16.13
+"problem data, open categories",T1,3137,lognormal,4.22,7.79,14.37,18.52
+"problem data, open categories",T1,3137,gamma,3.98,7.98,14.06,17.26
+"problem data, open categories",T1,3137,weibull,2.99,8.17,14.38,16.98
+"problem data, open categories",T1,3137,shifted lognormal,4.33,7.67,14.74,19.62
+"problem data, open categories",BIKE,3137,data,71.03,86.3,115.09,130.99
+"problem data, open categories",BIKE,3137,normal,65.53,89.01,112.49,122.22
+"problem data, open categories",BIKE,3137,lognormal,68.68,87.97,112.67,124.84
+"problem data, open categories",BIKE,3137,gamma,67.86,88.32,112.52,123.71
+"problem data, open categories",BIKE,3137,weibull,55.34,89.05,116.36,125.87
+"problem data, open categories",BIKE,3137,shifted lognormal,70.96,86.49,115.57,134.08
+"problem data, open categories",T2,3137,data,1.4,2.77,6.54,9.42
+"problem data, open categories",T2,3137,normal,0.38,3.23,6.08,7.26
+"problem data, open categories",T2,3137,lognormal,1.32,2.87,6.26,8.64
+"problem data, open categories",T2,3137,gamma,1.18,2.99,6.1,7.82
+"problem data, open categories",T2,3137,weibull,0.83,3.05,6.35,7.87
+"problem data, open categories",T2,3137,shifted lognormal,1.39,2.79,6.58,9.67
+"problem data, open categories",RUN,3137,data,45.21,58.62,83.79,98.23
+"problem data, open categories",RUN,3137,normal,40.88,60.61,80.33,88.5
+"problem data, open categories",RUN,3137,lognormal,43.8,59.53,80.9,91.87
+"problem data, open categories",RUN,3137,gamma,43.07,59.88,80.6,90.39
+"problem data, open categories",RUN,3137,weibull,35.27,60.77,82.52,90.28
+"problem data, open categories",RUN,3137,shifted lognormal,45.1,58.6,82.89,97.98
+"problem data, open categories",FINALTM,3137,data,144.99,179.75,239.54,270.79
+"problem data, open categories",FINALTM,3137,normal,135.86,184.35,232.83,252.92
+"problem data, open categories",FINALTM,3137,lognormal,141.61,182.15,234.29,260.05
+"problem data, open categories",FINALTM,3137,gamma,140.09,182.88,233.61,257.07
+"problem data, open categories",FINALTM,3137,weibull,118.66,185.24,237.94,256.11
+"problem data, open categories",FINALTM,3137,shifted lognormal,144.85,179.93,238.83,273.7
