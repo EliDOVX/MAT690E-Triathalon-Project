@@ -34,5 +34,5 @@ and any AI-use notes (methods proposed and adopted, figures or tables produced, 
 - Nothing is recorded in `docs/DECISIONS.md`: the items are a draft until a team member signs them
   off. Flagged as open or unverified: the 30 km road distance, the 3% DNF cap, the cutoff percentile
   and buffer, and the congestion cost of slowest-first waves.
-- AI use: Claude proposed the backward cutoff rule, the percentile-then-Monte-Carlo method, and
-  lognormal split times in the discussion; Claude wrote this file. No code, figures or tables.
+- AI use: Claude wrote this file from a summary of the discussion, which was held with Claude. Evan
+  to confirm which ideas Claude proposed, for the AI Use Statement. No code, figures or tables.
