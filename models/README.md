@@ -9,4 +9,4 @@ Work that is not part of the final model goes in `experiments/`, not on an unmer
 
 | Folder | What | Status |
 |---|---|---|
-| *(none yet)* | | |
+| `explore/` | Data exploration: leg-time distributions, skewness, correlations, family comparison | exploration (T4, T11) |

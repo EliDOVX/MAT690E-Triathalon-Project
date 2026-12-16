@@ -1,0 +1,37 @@
+group,leg,family,ks,fitted_p99_min,data_p99_min
+M OPEN,SWIM,normal,0.0601,33.35,36.34
+M OPEN,SWIM,lognormal,0.0306,34.49,36.34
+M OPEN,SWIM,shifted lognormal,0.0147,36.34,36.34
+M OPEN,SWIM,gamma,0.0400,34.00,36.34
+M OPEN,SWIM,inverse Gaussian,0.0309,34.49,36.34
+M OPEN,SWIM,skew-normal,0.0274,35.46,36.34
+M OPEN,BIKE,normal,0.0801,112.16,120.93
+M OPEN,BIKE,lognormal,0.0540,113.98,120.93
+M OPEN,BIKE,shifted lognormal,0.0111,120.98,120.93
+M OPEN,BIKE,gamma,0.0629,113.22,120.93
+M OPEN,BIKE,inverse Gaussian,0.0548,114.00,120.93
+M OPEN,BIKE,skew-normal,0.0313,117.93,120.93
+M OPEN,RUN,normal,0.0886,87.11,95.15
+M OPEN,RUN,lognormal,0.0481,90.34,95.15
+M OPEN,RUN,shifted lognormal,0.0184,96.51,95.15
+M OPEN,RUN,gamma,0.0616,88.93,95.15
+M OPEN,RUN,inverse Gaussian,0.0496,90.32,95.15
+M OPEN,RUN,skew-normal,0.0374,92.93,95.15
+F OPEN,SWIM,normal,0.0762,30.34,33.30
+F OPEN,SWIM,lognormal,0.0458,31.05,33.30
+F OPEN,SWIM,shifted lognormal,0.0341,32.42,33.30
+F OPEN,SWIM,gamma,0.0561,30.75,33.30
+F OPEN,SWIM,inverse Gaussian,0.0466,31.05,33.30
+F OPEN,SWIM,skew-normal,0.0411,31.79,33.30
+F OPEN,BIKE,normal,0.0754,133.94,150.86
+F OPEN,BIKE,lognormal,0.0439,136.50,150.86
+F OPEN,BIKE,shifted lognormal,0.0189,144.73,150.86
+F OPEN,BIKE,gamma,0.0546,135.39,150.86
+F OPEN,BIKE,inverse Gaussian,0.0450,136.53,150.86
+F OPEN,BIKE,skew-normal,0.0284,141.44,150.86
+F OPEN,RUN,normal,0.0798,91.08,101.69
+F OPEN,RUN,lognormal,0.0471,94.38,101.69
+F OPEN,RUN,shifted lognormal,0.0191,101.43,101.69
+F OPEN,RUN,gamma,0.0585,92.95,101.69
+F OPEN,RUN,inverse Gaussian,0.0479,94.36,101.69
+F OPEN,RUN,skew-normal,0.0328,97.32,101.69
