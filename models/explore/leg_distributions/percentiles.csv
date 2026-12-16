@@ -1,0 +1,169 @@
+dataset,leg,n,source,p5,p50,p95,p99
+"problem data, all",SWIM,3217,data,17.3,22.4,30.26,35.43
+"problem data, all",SWIM,3217,normal,16.13,22.97,29.8,32.63
+"problem data, all",SWIM,3217,lognormal,17.0,22.62,30.09,33.86
+"problem data, all",SWIM,3217,gamma,16.79,22.73,29.94,33.32
+"problem data, all",SWIM,3217,weibull,13.8,23.0,30.65,33.35
+"problem data, all",SWIM,3217,shifted lognormal,17.16,22.5,30.34,34.58
+"problem data, all",T1,3217,data,4.15,7.62,14.75,19.43
+"problem data, all",T1,3217,normal,2.74,8.26,13.79,16.08
+"problem data, all",T1,3217,lognormal,4.11,7.68,14.34,18.57
+"problem data, all",T1,3217,gamma,3.86,7.87,14.01,17.25
+"problem data, all",T1,3217,weibull,2.91,8.07,14.31,16.94
+"problem data, all",T1,3217,shifted lognormal,4.22,7.56,14.72,19.72
+"problem data, all",BIKE,3217,data,70.15,85.93,114.94,130.73
+"problem data, all",BIKE,3217,normal,64.77,88.53,112.29,122.13
+"problem data, all",BIKE,3217,lognormal,67.93,87.46,112.6,125.02
+"problem data, all",BIKE,3217,gamma,67.11,87.81,112.4,123.77
+"problem data, all",BIKE,3217,weibull,54.82,88.59,116.03,125.6
+"problem data, all",BIKE,3217,shifted lognormal,69.86,86.19,115.08,132.82
+"problem data, all",T2,3217,data,1.32,2.73,6.52,9.36
+"problem data, all",T2,3217,normal,0.32,3.18,6.04,7.22
+"problem data, all",T2,3217,lognormal,1.26,2.81,6.28,8.77
+"problem data, all",T2,3217,gamma,1.12,2.93,6.09,7.85
+"problem data, all",T2,3217,weibull,0.79,2.99,6.31,7.85
+"problem data, all",T2,3217,shifted lognormal,1.3,2.75,6.5,9.46
+"problem data, all",RUN,3217,data,44.03,58.28,83.62,97.97
+"problem data, all",RUN,3217,normal,39.91,60.1,80.29,88.65
+"problem data, all",RUN,3217,lognormal,42.77,58.94,81.22,92.76
+"problem data, all",RUN,3217,gamma,42.07,59.33,80.76,90.95
+"problem data, all",RUN,3217,weibull,34.64,60.28,82.31,90.2
+"problem data, all",RUN,3217,shifted lognormal,43.48,58.41,82.39,96.18
+"problem data, all",FINALTM,3217,data,141.19,178.75,239.35,269.24
+"problem data, all",FINALTM,3217,normal,133.21,183.04,232.86,253.51
+"problem data, all",FINALTM,3217,lognormal,138.84,180.67,235.09,262.19
+"problem data, all",FINALTM,3217,gamma,137.38,181.46,234.09,258.53
+"problem data, all",FINALTM,3217,weibull,116.9,184.0,237.45,255.92
+"problem data, all",FINALTM,3217,shifted lognormal,140.52,179.47,237.62,269.42
+"problem data, open categories",SWIM,3137,data,17.68,22.52,30.33,35.52
+"problem data, open categories",SWIM,3137,normal,16.48,23.14,29.8,32.56
+"problem data, open categories",SWIM,3137,lognormal,17.38,22.81,29.96,33.54
+"problem data, open categories",SWIM,3137,gamma,17.15,22.92,29.87,33.11
+"problem data, open categories",SWIM,3137,weibull,14.01,23.17,30.73,33.39
+"problem data, open categories",SWIM,3137,shifted lognormal,17.79,22.53,30.55,35.34
+"problem data, open categories",T1,3137,data,4.31,7.72,14.78,19.46
+"problem data, open categories",T1,3137,normal,2.87,8.36,13.86,16.13
+"problem data, open categories",T1,3137,lognormal,4.22,7.79,14.37,18.52
+"problem data, open categories",T1,3137,gamma,3.98,7.98,14.06,17.26
+"problem data, open categories",T1,3137,weibull,2.99,8.17,14.38,16.98
+"problem data, open categories",T1,3137,shifted lognormal,4.33,7.67,14.74,19.62
+"problem data, open categories",BIKE,3137,data,71.03,86.3,115.09,130.99
+"problem data, open categories",BIKE,3137,normal,65.53,89.01,112.49,122.22
+"problem data, open categories",BIKE,3137,lognormal,68.68,87.97,112.67,124.84
+"problem data, open categories",BIKE,3137,gamma,67.86,88.32,112.52,123.71
+"problem data, open categories",BIKE,3137,weibull,55.34,89.05,116.36,125.87
+"problem data, open categories",BIKE,3137,shifted lognormal,70.96,86.49,115.57,134.08
+"problem data, open categories",T2,3137,data,1.4,2.77,6.54,9.42
+"problem data, open categories",T2,3137,normal,0.38,3.23,6.08,7.26
+"problem data, open categories",T2,3137,lognormal,1.32,2.87,6.26,8.64
+"problem data, open categories",T2,3137,gamma,1.18,2.99,6.1,7.82
+"problem data, open categories",T2,3137,weibull,0.83,3.05,6.35,7.87
+"problem data, open categories",T2,3137,shifted lognormal,1.39,2.79,6.58,9.67
+"problem data, open categories",RUN,3137,data,45.21,58.62,83.79,98.23
+"problem data, open categories",RUN,3137,normal,40.88,60.61,80.33,88.5
+"problem data, open categories",RUN,3137,lognormal,43.8,59.53,80.9,91.87
+"problem data, open categories",RUN,3137,gamma,43.07,59.88,80.6,90.39
+"problem data, open categories",RUN,3137,weibull,35.27,60.77,82.52,90.28
+"problem data, open categories",RUN,3137,shifted lognormal,45.1,58.6,82.89,97.98
+"problem data, open categories",FINALTM,3137,data,144.99,179.75,239.54,270.79
+"problem data, open categories",FINALTM,3137,normal,135.86,184.35,232.83,252.92
+"problem data, open categories",FINALTM,3137,lognormal,141.61,182.15,234.29,260.05
+"problem data, open categories",FINALTM,3137,gamma,140.09,182.88,233.61,257.07
+"problem data, open categories",FINALTM,3137,weibull,118.66,185.24,237.94,256.11
+"problem data, open categories",FINALTM,3137,shifted lognormal,144.85,179.93,238.83,273.7
+japan_champs_2023_elite_men,SWIM,45,data,16.82,17.57,18.27,18.99
+japan_champs_2023_elite_men,SWIM,45,normal,16.53,17.53,18.53,18.95
+japan_champs_2023_elite_men,SWIM,45,lognormal,16.55,17.52,18.54,18.98
+japan_champs_2023_elite_men,SWIM,45,gamma,16.54,17.52,18.54,18.97
+japan_champs_2023_elite_men,SWIM,45,weibull,15.93,17.59,18.59,18.9
+japan_champs_2023_elite_men,SWIM,45,shifted lognormal,16.8,17.27,19.45,21.93
+japan_champs_2023_elite_men,T1,45,data,1.1,1.23,1.35,1.45
+japan_champs_2023_elite_men,T1,45,normal,1.09,1.23,1.37,1.42
+japan_champs_2023_elite_men,T1,45,lognormal,1.09,1.22,1.37,1.44
+japan_champs_2023_elite_men,T1,45,gamma,1.09,1.23,1.37,1.43
+japan_champs_2023_elite_men,T1,45,weibull,1.02,1.23,1.37,1.42
+japan_champs_2023_elite_men,T1,45,shifted lognormal,1.09,1.22,1.37,1.44
+japan_champs_2023_elite_men,BIKE,45,data,58.95,61.23,63.16,63.43
+japan_champs_2023_elite_men,BIKE,45,normal,59.22,61.13,63.04,63.83
+japan_champs_2023_elite_men,BIKE,45,lognormal,59.23,61.12,63.06,63.89
+japan_champs_2023_elite_men,BIKE,45,gamma,59.23,61.12,63.06,63.87
+japan_champs_2023_elite_men,BIKE,45,weibull,58.53,61.29,62.9,63.38
+japan_champs_2023_elite_men,BIKE,45,shifted lognormal,59.22,61.13,63.04,63.83
+japan_champs_2023_elite_men,T2,45,data,0.45,0.57,0.78,1.15
+japan_champs_2023_elite_men,T2,45,normal,0.36,0.6,0.84,0.95
+japan_champs_2023_elite_men,T2,45,lognormal,0.42,0.59,0.83,0.95
+japan_champs_2023_elite_men,T2,45,gamma,0.4,0.59,0.83,0.95
+japan_champs_2023_elite_men,T2,45,weibull,0.29,0.6,0.89,1.0
+japan_champs_2023_elite_men,T2,45,shifted lognormal,0.45,0.46,22602.77,9325665.61
+japan_champs_2023_elite_men,RUN,45,data,32.5,35.32,38.33,39.26
+japan_champs_2023_elite_men,RUN,45,normal,32.47,35.49,38.51,39.76
+japan_champs_2023_elite_men,RUN,45,lognormal,32.54,35.44,38.6,39.99
+japan_champs_2023_elite_men,RUN,45,gamma,32.52,35.46,38.57,39.91
+japan_champs_2023_elite_men,RUN,45,weibull,31.47,35.72,38.36,39.17
+japan_champs_2023_elite_men,RUN,45,shifted lognormal,32.47,35.49,38.51,39.76
+japan_champs_2023_elite_men,FINALTM,45,data,111.24,116.17,120.22,121.12
+japan_champs_2023_elite_men,FINALTM,45,normal,111.11,115.98,120.85,122.86
+japan_champs_2023_elite_men,FINALTM,45,lognormal,111.16,115.94,120.93,123.06
+japan_champs_2023_elite_men,FINALTM,45,gamma,111.14,115.95,120.9,122.99
+japan_champs_2023_elite_men,FINALTM,45,weibull,109.72,116.42,120.37,121.55
+japan_champs_2023_elite_men,FINALTM,45,shifted lognormal,111.11,115.98,120.85,122.86
+kisarazu_2024_ag,SWIM,765,data,25.32,36.1,49.2,54.95
+kisarazu_2024_ag,SWIM,765,normal,25.06,36.58,48.1,52.88
+kisarazu_2024_ag,SWIM,765,lognormal,26.16,35.92,49.32,56.24
+kisarazu_2024_ag,SWIM,765,gamma,25.89,36.14,48.79,54.78
+kisarazu_2024_ag,SWIM,765,weibull,22.7,36.89,48.46,52.5
+kisarazu_2024_ag,SWIM,765,shifted lognormal,25.92,36.12,48.82,54.96
+kisarazu_2024_ag,T1,765,data,2.82,5.3,9.69,11.96
+kisarazu_2024_ag,T1,765,normal,2.2,5.67,9.15,10.59
+kisarazu_2024_ag,T1,765,lognormal,2.89,5.31,9.74,12.53
+kisarazu_2024_ag,T1,765,gamma,2.76,5.43,9.43,11.52
+kisarazu_2024_ag,T1,765,weibull,2.22,5.6,9.4,10.95
+kisarazu_2024_ag,T1,765,shifted lognormal,2.86,5.33,9.65,12.27
+kisarazu_2024_ag,BIKE+T2,765,data,70.11,88.23,111.97,119.75
+kisarazu_2024_ag,BIKE+T2,765,normal,68.58,89.2,109.83,118.37
+kisarazu_2024_ag,BIKE+T2,765,lognormal,70.19,88.34,111.17,122.27
+kisarazu_2024_ag,BIKE+T2,765,gamma,69.76,88.62,110.63,120.7
+kisarazu_2024_ag,BIKE+T2,765,weibull,62.95,90.09,110.2,116.92
+kisarazu_2024_ag,BIKE+T2,765,shifted lognormal,70.31,88.25,111.36,122.79
+kisarazu_2024_ag,RUN,765,data,42.6,57.47,78.81,89.71
+kisarazu_2024_ag,RUN,765,normal,39.9,58.75,77.6,85.41
+kisarazu_2024_ag,RUN,765,lognormal,42.18,57.68,78.89,89.82
+kisarazu_2024_ag,RUN,765,gamma,41.61,58.04,78.31,87.9
+kisarazu_2024_ag,RUN,765,weibull,35.02,59.0,79.11,86.22
+kisarazu_2024_ag,RUN,765,shifted lognormal,42.59,57.36,79.64,91.92
+kisarazu_2024_ag,FINALTM,765,data,148.49,188.38,236.78,255.55
+kisarazu_2024_ag,FINALTM,765,normal,144.84,190.21,235.58,254.38
+kisarazu_2024_ag,FINALTM,765,lognormal,147.89,188.2,239.5,264.65
+kisarazu_2024_ag,FINALTM,765,gamma,147.07,188.87,237.93,260.48
+kisarazu_2024_ag,FINALTM,765,weibull,135.05,192.42,234.79,248.93
+kisarazu_2024_ag,FINALTM,765,shifted lognormal,146.62,189.19,237.29,259.01
+yokohama_2024_ag,SWIM,971,data,23.98,32.78,41.23,43.82
+yokohama_2024_ag,SWIM,971,normal,24.18,32.74,41.3,44.84
+yokohama_2024_ag,SWIM,971,lognormal,24.65,32.31,42.35,47.38
+yokohama_2024_ag,SWIM,971,gamma,24.53,32.45,41.92,46.32
+yokohama_2024_ag,SWIM,971,weibull,22.94,33.18,40.83,43.4
+yokohama_2024_ag,SWIM,971,shifted lognormal,24.18,32.74,41.3,44.84
+yokohama_2024_ag,T1,971,data,3.28,5.62,8.94,10.61
+yokohama_2024_ag,T1,971,normal,2.93,5.83,8.72,9.92
+yokohama_2024_ag,T1,971,lognormal,3.39,5.57,9.16,11.25
+yokohama_2024_ag,T1,971,gamma,3.3,5.66,8.94,10.6
+yokohama_2024_ag,T1,971,weibull,2.72,5.81,8.91,10.1
+yokohama_2024_ag,T1,971,shifted lognormal,3.36,5.6,9.06,10.99
+yokohama_2024_ag,BIKE+T2,971,data,66.97,78.28,92.42,97.79
+yokohama_2024_ag,BIKE+T2,971,normal,66.14,78.69,91.24,96.44
+yokohama_2024_ag,BIKE+T2,971,lognormal,66.82,78.32,91.8,98.05
+yokohama_2024_ag,BIKE+T2,971,gamma,66.62,78.44,91.59,97.43
+yokohama_2024_ag,BIKE+T2,971,weibull,61.73,79.36,91.4,95.27
+yokohama_2024_ag,BIKE+T2,971,shifted lognormal,66.93,78.24,91.96,98.46
+yokohama_2024_ag,RUN,971,data,38.04,48.4,64.82,73.31
+yokohama_2024_ag,RUN,971,normal,35.88,49.38,62.88,68.47
+yokohama_2024_ag,RUN,971,lognormal,37.33,48.73,63.6,71.02
+yokohama_2024_ag,RUN,971,gamma,36.95,48.94,63.29,69.96
+yokohama_2024_ag,RUN,971,weibull,32.07,49.76,63.7,68.49
+yokohama_2024_ag,RUN,971,shifted lognormal,37.81,48.38,64.36,73.18
+yokohama_2024_ag,FINALTM,971,data,135.35,166.63,199.98,213.54
+yokohama_2024_ag,FINALTM,971,normal,134.43,166.63,198.84,212.18
+yokohama_2024_ag,FINALTM,971,lognormal,136.16,165.47,201.11,218.03
+yokohama_2024_ag,FINALTM,971,gamma,135.67,165.86,200.23,215.73
+yokohama_2024_ag,FINALTM,971,weibull,126.11,168.4,198.13,207.83
+yokohama_2024_ag,FINALTM,971,shifted lognormal,135.21,166.18,199.6,214.2

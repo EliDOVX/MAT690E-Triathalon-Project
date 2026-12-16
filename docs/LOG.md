@@ -23,3 +23,19 @@ and any AI-use notes (methods proposed and adopted, figures or tables produced, 
 - Recorded D4 (no letter to the Mayor) and D5 (teacher extension not released yet). Updated
   `docs/PROBLEM.md`, `docs/plan/requirements.md` (R6 struck), `docs/plan/final-checklist.md`,
   `CLAUDE.md` and `docs/TASKS.md` (T8 reworded, T9 added) to match.
+
+## 2026-12-16, leg distributions (Claude session, `claude/project-thread-hd5wty`), task T10
+
+- Evan asked for a quick look at whether real race results are a good basis for leg-time
+  distributions. Fitted normal, lognormal, gamma, Weibull and shifted lognormal to each leg of the
+  problem's data and of two public age-group races and one elite race. Files:
+  `models/explore/leg_distributions/` (script, CSVs, two figures, README with results and options),
+  `data/external/` (download script, de-identified splits, README).
+- Rule 1: searches were about triathlon results data sets only; no page about the contest was shown
+  or opened.
+- Findings, for the team to decide on (no choice made): legs are right-skewed, so normal fits are poor;
+  shifted lognormal fits best on every leg; legs are correlated (Spearman 0.33 to 0.79), and drawing
+  legs independently makes the 99th-percentile total about 30 minutes too fast; real races have
+  cutoffs and lighter tails, and the problem data's swim is much faster than the real races'.
+- AI use: Claude found the data, wrote the scripts, and produced all tables and figures in these
+  folders. Nothing here is adopted yet.

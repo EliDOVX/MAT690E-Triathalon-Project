@@ -9,4 +9,4 @@ Work that is not part of the final model goes in `experiments/`, not on an unmer
 
 | Folder | What | Status |
 |---|---|---|
-| *(none yet)* | | |
+| `explore/leg_distributions/` | Distributions of leg times, problem data vs. public races (T10) | exploration |
