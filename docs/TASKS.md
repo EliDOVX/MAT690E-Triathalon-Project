@@ -28,6 +28,7 @@ the log entry. Task numbers are never reused.
 | # | Task | Log entry |
 |---|---|---|
 | T0 | Repository setup: rules, problem text, data, shared records, plan skeleton | 2026-12-14, setup |
+| T10 | Record the draft plan from Evan's 2026-12-16 discussion in `docs/plan/working-plan.md` | 2026-12-16, working plan |
 
 ## Open questions (for the team)
 
