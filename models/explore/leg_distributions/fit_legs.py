@@ -1,8 +1,8 @@
-"""Fit candidate distributions to each leg's time, for the problem's data and for public race results.
+"""Fit candidate distributions to each leg's time in the problem's data.
 
 Exploration only (task T10): nothing here is a modeling choice. Run from the repository root:
     python models/explore/leg_distributions/fit_legs.py
-Inputs:  data/tri_results.csv, data/external/external_splits.csv
+Input:   data/tri_results.csv
 Outputs (next to this script): fits.csv, percentiles.csv, correlations.csv, field_compare.csv,
          independence_check.csv,
          fits_problem_data.png, qq_problem_data.png
@@ -40,16 +40,6 @@ def load():
     p = p.assign(**{c: minutes(p[c]) for c in LEGS})
     sets["problem data, all"] = p[LEGS]
     sets["problem data, open categories"] = p[~p.CATEGORY.str.contains("PRO|PREMIER")][LEGS]
-    e = pd.read_csv(ROOT / "data/external/external_splits.csv")
-    e = e[e.status == "finisher"]
-    for race, g in e.groupby("race"):
-        g = g.dropna(subset=["SWIM", "T1", "BIKE", "RUN"]).copy()
-        for c in LEGS:
-            g[c] = minutes(g[c]) if g[c].notna().all() else np.nan
-        if g.T2.isna().all():  # these races report T2 inside the bike time
-            g = g.rename(columns={"BIKE": "BIKE+T2"})
-        sets[race] = g[[c for c in ["SWIM", "T1", "BIKE", "BIKE+T2", "T2", "RUN", "FINALTM"]
-                        if c in g and g[c].notna().all()]]
     return sets
 
 

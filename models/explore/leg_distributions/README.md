@@ -1,15 +1,14 @@
 # Leg-time distributions (exploration, task T10)
 
 **What this is.** A quick check of which probability distribution fits each leg's time (swim, T1,
-bike, T2, run, total) in the problem's data, compared with two real age-group Olympic-distance races
-and one elite race. Exploration only: it proposes options and makes no modeling choice (the plan's
+bike, T2, run, total) in the problem's data. No outside race data is used (the team wants to avoid
+scraping). Exploration only: it proposes options and makes no modeling choice (the plan's
 Part 1 is not approved yet).
 
 **Run** (from the repository root, about 10 s): `python models/explore/leg_distributions/fit_legs.py`.
 Needs `numpy`, `pandas`, `scipy`, `matplotlib`.
 
-**Inputs.** `data/tri_results.csv` (the problem's 3,217 finishers) and `data/external/external_splits.csv`
-(see `data/external/README.md`).
+**Input.** `data/tri_results.csv` (the problem's 3,217 finishers).
 
 | Output | What it holds |
 |---|---|
@@ -50,47 +49,32 @@ Candidates, all fitted by maximum likelihood: normal; lognormal; gamma; Weibull;
 ### Legs are strongly correlated
 
 Spearman correlations in the problem data are 0.33 to 0.79 (bike–run 0.68, T1–bike 0.79, swim–run
-0.45); the two real age-group races show 0.46 to 0.72. A slow swimmer is usually a slow cyclist and
+0.45). A slow swimmer is usually a slow cyclist and
 runner. If a simulation draws each leg independently, the total time's spread shrinks: standard
 deviation 19.7 min instead of 30.3, and the 99th-percentile total is 239.5 min instead of 269.2,
 **about 30 minutes too fast**, right where the road-closure time is decided.
 
-### Real race results compared (finishers only)
+### The swim times are not physically possible for a 1,500 m swim
 
-| Data set | n | Swim p50 | T1 p50 | Bike(+T2) p50 | Run p50 | Total p50 | Total p95/p50 |
-|---|---|---|---|---|---|---|---|
-| Problem data | 3,217 | 22.4 | 7.6 | 88.9 (bike+T2) | 58.3 | 178.8 | 1.34 |
-| Kisarazu 2024, age group | 765 | 36.1 | 5.3 | 88.2 | 57.5 | 188.4 | 1.26 |
-| Yokohama 2024, age group | 971 | 32.8 | 5.6 | 78.3 | 48.4 | 166.6 | 1.20 |
-| Japan Championships 2023, elite men | 45 | 17.6 | 1.2 | 61.2 | 35.3 | 116.2 | 1.04 |
-
-- Bike and run in the problem data look like a real age-group field (Kisarazu's medians are within
-  1 minute). The problem data's **swim is fast** (median 22.4 min, 1:30 per 100 m) next to real
-  age-group swims of 33 to 36 min, and its T1 is slow (7.6 vs. 5.3 to 5.6 min). Both are properties
-  of the course (current, distance to transition), which is why the problem's own data, not another
-  race's, should set our times.
-- The real races have **lighter slow tails** (total p95/p50 of 1.20 to 1.26, vs. 1.34). They enforce
-  cutoffs: about 7% of starters in each race have no official finish (DNF, over the time limit, or
-  another non-finish code; Kisarazu 61 of 835, Yokohama 78 of 1,051), and they are not among the
-  finishers. The problem data list finishers only and have no cutoff visible
-  (slowest total 5:58). In Yokohama the swim is even symmetric (normal fits best), consistent with a
-  swim cutoff trimming the tail.
-- **Elite results are not a usable basis for the open field:** spreads are 2% to 5% of the median
-  (vs. 16% to 18%), their bike is draft-legal pack riding, and three-parameter fits collapse to a
-  normal. They are only relevant for the few pro and premier athletes.
+16 athletes swam faster than the world record for 1,500 m freestyle in a 50 m pool: 10 men under
+14:26.79 (Johannes Liebmann, 2026) and 6 women under 15:20.48 (Katie Ledecky, 2018), source:
+[Wikipedia, World record progression 1500 metres freestyle](https://en.wikipedia.org/wiki/World_record_progression_1500_metres_freestyle).
+The fastest swim in the data is 12:02. Open-water swimming is slower than pool swimming (no walls to
+push off, sighting, waves), so these times mean the swim course was short, current-assisted, or the
+data are not real. The median, 22.4 min (1:30 per 100 m), is fast for an open field. Bike (median
+27.9 km/h, fastest 42.0 km/h) and run look plausible. The swim's distribution therefore needs a
+correction or a sensitivity check before it stands for a true 1,500 m swim.
 
 ## Options for the team (no choice made here)
 
-1. **Resample whole athletes from the problem data** (bootstrap rows). Keeps each athlete's five times
-   together, so correlations and the real slow tail come for free; nothing to fit. Cannot produce a
-   time slower than the slowest in the data, and changing distances (Problem Part 2) needs a pace
-   scaling rule.
-2. **Fitted shifted-lognormal legs, drawn with correlation** (e.g. correlated normals on the log scale,
-   using `correlations.csv`). Smooth and easy to scale for Problem Part 2; 5 × 3 parameters plus a
-   correlation matrix; tail beyond the 99.5th percentile still a little light.
+1. **Lognormal per leg from the problem data, correlated through one ability factor.** μ and σ are
+   the mean and standard deviation of ln(minutes) (swim 3.119, 0.174; bike 4.471, 0.154; run 4.077,
+   0.195). Each athlete gets one standard normal Z (ability) and each leg an independent ε:
+   ln t = μ + σ(ρZ + √(1−ρ²)ε). This keeps the correlation, needs no outside data, and scales to
+   other distances (Problem Part 2).
+2. **Shifted lognormal** (a minimum time plus a lognormal): best fit on every leg, one more parameter
+   per leg.
 3. **Plain lognormal, independent legs.** Simplest, but the total's 99th percentile comes out about
-   30 minutes too fast and each leg's tail several minutes too fast, so it understates road-closure
-   time. Not recommended without a correction.
-4. **Published summary statistics** (means and percentiles from other races). Gives medians but no
-   correlations and no slow tail, and those races' courses differ (swim above), so useful only as a
-   check on the data.
+   30 minutes too fast, which understates road-closure time.
+4. **Resample whole athletes from the problem data.** Keeps correlations and the slow tail, but is not
+   a formula and inherits the swim problem above.

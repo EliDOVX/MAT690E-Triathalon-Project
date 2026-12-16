@@ -28,7 +28,7 @@ the log entry. Task numbers are never reused.
 | # | Task | Log entry |
 |---|---|---|
 | T0 | Repository setup: rules, problem text, data, shared records, plan skeleton | 2026-12-14, setup |
-| T10 | Leg-time distributions: fit candidate distributions to each leg, compare with public Olympic-distance results (`models/explore/leg_distributions/`, `data/external/`) | 2026-12-16, leg distributions |
+| T10 | Leg-time distributions: fit candidate distributions to each leg of the problem data (`models/explore/leg_distributions/`) | 2026-12-16, leg distributions |
 
 ## Open questions (for the team)
 

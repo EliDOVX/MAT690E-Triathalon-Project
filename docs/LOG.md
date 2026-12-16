@@ -39,3 +39,13 @@ and any AI-use notes (methods proposed and adopted, figures or tables produced, 
   cutoffs and lighter tails, and the problem data's swim is much faster than the real races'.
 - AI use: Claude found the data, wrote the scripts, and produced all tables and figures in these
   folders. Nothing here is adopted yet.
+
+## 2026-12-16, leg distributions, revision (Claude session, `claude/project-thread-hd5wty`), task T10
+
+- Evan: "we really want to minimize data scraping. This should be a math intensive project." Removed
+  `data/external/` and the outside-race comparison; the analysis now uses only the problem's data.
+- Evan questioned the swim times. Checked: 16 swims in the data beat the 1,500 m pool world record
+  (10 men under 14:26.79, 6 women under 15:20.48; source in the folder README), fastest 12:02. Recorded
+  in `models/explore/leg_distributions/README.md` as a data problem needing a correction or sensitivity
+  check. A person (Evan) caught this; the earlier AI write-up called the swim "fast" without testing
+  whether it was possible.

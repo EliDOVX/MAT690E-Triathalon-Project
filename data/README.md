@@ -4,7 +4,6 @@
 |---|---|
 | `raw/HiMCM_TriDataSet.xlsx` | The problem's attachment, unchanged. Downloaded 2026-12-14 from <https://www.contest.comap.com/highschool/contests/himcm/2016_Files/HiMCM_TriDataSet.xlsx>. One sheet, "2016 Triathlon Data". |
 | `tri_results.csv` | The same data as CSV: one row per finisher, 3,217 rows. Made by `export_tridata.py`. |
-| `external/` | Public results from other Olympic-distance races, used only as a check (see `external/README.md`). |
 | `export_tridata.py` | Rebuilds the CSV from the `.xlsx`: `python data/export_tridata.py` (needs `openpyxl`). |
 
 Source of the data: results of "a recent triathlon" at Olympic distance (1,500 m swim, 40 km bike,
