@@ -23,3 +23,16 @@ and any AI-use notes (methods proposed and adopted, figures or tables produced, 
 - Recorded D4 (no letter to the Mayor) and D5 (teacher extension not released yet). Updated
   `docs/PROBLEM.md`, `docs/plan/requirements.md` (R6 struck), `docs/plan/final-checklist.md`,
   `CLAUDE.md` and `docs/TASKS.md` (T8 reworded, T9 added) to match.
+
+## 2026-12-16, working plan (Claude session, `claude/project-thread-fvzyh4`)
+
+- Task T10 (added and done in this branch): recorded the plan so far from Evan's planning discussion
+  in `docs/plan/working-plan.md` (course in Portsmouth and Exeter, NH; hand-drawn routes; slowest-first
+  waves; DNF checkpoints with cutoffs worked back from reopening; objective of closure time plus a
+  congestion penalty; deterministic, then Monte Carlo, then optimization). Added it to
+  `docs/plan/README.md`.
+- Nothing is recorded in `docs/DECISIONS.md`: the items are a draft until a team member signs them
+  off. Flagged as open or unverified: the 30 km road distance, the 3% DNF cap, the cutoff percentile
+  and buffer, and the congestion cost of slowest-first waves.
+- AI use: Claude proposed the backward cutoff rule, the percentile-then-Monte-Carlo method, and
+  lognormal split times in the discussion; Claude wrote this file. No code, figures or tables.
