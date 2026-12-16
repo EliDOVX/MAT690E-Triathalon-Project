@@ -49,3 +49,11 @@ and any AI-use notes (methods proposed and adopted, figures or tables produced, 
   in `models/explore/leg_distributions/README.md` as a data problem needing a correction or sensitivity
   check. A person (Evan) caught this; the earlier AI write-up called the swim "fast" without testing
   whether it was possible.
+
+## 2026-12-16, congestion integral notes (Claude session, `claude/project-thread-hd5wty`)
+
+- Evan described the team's congestion measure, the double integral of p(x,t)² over position and
+  time, and asked what it means and why it is squared. Wrote `docs/plan/congestion-integral-notes.md`:
+  meaning (collision probability), why squared, closed form for one wave with lognormal speeds
+  (checked numerically), multi-wave cross terms, and open points. No decision recorded.
+- AI use: Claude derived the closed form and wrote the notes.
